@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://hamzahmad6.github.io/Portfolio/">
-    <img src="assets/banner.svg" alt="Hamza Ahmed — Portfolio: Data Analytics, Business Intelligence and Software Engineering" width="100%">
+    <img src="banner.svg" alt="Hamza Ahmed — Portfolio: Data Analytics, Business Intelligence and Software Engineering" width="100%">
   </a>
 </p>
 
@@ -31,13 +31,13 @@ One page, built to be read in under a minute by a recruiter: who I am, where I'v
 ## Preview
 
 <p align="center">
-  <a href="https://hamzahmad6.github.io/Portfolio/"><img src="assets/preview-desktop.png" alt="Portfolio hero section on desktop" width="100%"></a>
+  <a href="https://hamzahmad6.github.io/Portfolio/"><img src="preview-desktop.png" alt="Portfolio hero section on desktop" width="100%"></a>
 </p>
 
 <table>
   <tr>
-    <td width="66%" valign="top"><img src="assets/preview-projects.png" alt="Projects section with the featured Airlines Intelligence dashboard"><p align="center"><sub><b>Projects</b> — featured Power BI capstone and engineering work</sub></p></td>
-    <td width="34%" valign="top"><img src="assets/preview-mobile.png" alt="Portfolio on a phone"><p align="center"><sub><b>Mobile</b> — every section stacks cleanly</sub></p></td>
+    <td width="66%" valign="top"><img src="preview-projects.png" alt="Projects section with the featured Airlines Intelligence dashboard"><p align="center"><sub><b>Projects</b> — featured Power BI capstone and engineering work</sub></p></td>
+    <td width="34%" valign="top"><img src="preview-mobile.png" alt="Portfolio on a phone"><p align="center"><sub><b>Mobile</b> — every section stacks cleanly</sub></p></td>
   </tr>
 </table>
 
@@ -59,7 +59,7 @@ One page, built to be read in under a minute by a recruiter: who I am, where I'v
 
 The interface follows the **60 / 30 / 10 rule**: one neutral base, one dominant brand color, and a single accent reserved for actions.
 
-<p align="center"><img src="assets/palette.svg" alt="Color system: 60% neutral, 30% navy, 10% accent blue" width="100%"></p>
+<p align="center"><img src="palette.svg" alt="Color system: 60% neutral, 30% navy, 10% accent blue" width="100%"></p>
 
 | Element | Choice | Why |
 |:--|:--|:--|
@@ -89,7 +89,8 @@ No frameworks, no build step, no JavaScript required — a single `index.html` t
 Portfolio/
 ├── index.html            # The entire site: markup and styles
 ├── Hamza_Ahmed_CV.pdf    # Downloadable CV
-├── assets/               # README banner, palette and screenshots
+├── banner.svg · palette.svg · footer.svg   # README graphics
+├── preview-*.png         # Site screenshots
 └── README.md
 ```
 
@@ -120,7 +121,7 @@ Deployment is automatic: every push to `main` is published by **GitHub Pages** t
 <br>
 
 <p align="center">
-  <a href="mailto:Hamzabatawy@gmail.com"><img src="assets/footer.svg" alt="Open to Data, BI and software internships — email Hamza" width="100%"></a>
+  <a href="mailto:Hamzabatawy@gmail.com"><img src="footer.svg" alt="Open to Data, BI and software internships — email Hamza" width="100%"></a>
 </p>
 
 <p align="center"><sub>© 2026 Hamza Ahmed · Designed and built in Cairo</sub></p>
